@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Customer Portal</title>
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="portal.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My Orders">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/portal.css">
+</head>
+<body class="portal">
+<div id="auth" hidden></div>
+<div id="netbar" hidden>No internet connection.</div>
+<div id="pt" hidden>
+  <header id="pt-top"></header>
+  <nav id="pt-tabs"></nav>
+  <main id="pt-view"></main>
+  <footer id="pt-foot"></footer>
+</div>
+<div id="modal-root"></div>
+<div id="toast" role="status"></div>
+<script>window.addEventListener('error', function (e) { if (/config\.js/.test(e.filename || '')) window.PP_CONFIG_ERR = e.message || 'error'; });</script>
+<script>document.write('<script src="config.js?v=' + Date.now() + '"><\/script>')</script>
+<script src="js/backend.js"></script>
+<script src="js/portal.js"></script>
+</body>
+</html>
